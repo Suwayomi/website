@@ -18,7 +18,7 @@ export default ({
 		path: "/tachiyomi-extension",
 		beforeEnter() {
 			window.location.href =
-				"tachiyomi://add-repo?url=https://raw.githubusercontent.com/suwayomi/tachiyomi-extension/repo/index.min.json";
+				"tachiyomi://add-repo?url=https://github.com/suwayomi/tachiyomi-extension/raw/repo/index.pb";
 		},
 	});
 };
